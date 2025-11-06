@@ -1,0 +1,1 @@
+export const url = "https://6909cbd61a446bb9cc200c02.mockapi.io/contact";
